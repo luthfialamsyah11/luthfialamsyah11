@@ -1,0 +1,40 @@
+name: Update GitHub Stats Dashboard
+
+on:
+  schedule:
+    # Runs daily at 00:00 UTC
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate stats-dashboard.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: luthfialamsyah11
+        run: python scripts/update_stats.py
+
+      - name: Commit updated stats SVG if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-dashboard.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh GitHub stats dashboard"
+            git push
+          else
+            echo "No changes to commit."
+          fi

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="244" viewBox="0 0 580 244" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="580" y2="244" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D1D"/>
+      <stop offset="60%" stop-color="#111630"/>
+      <stop offset="100%" stop-color="#0D1629"/>
+    </linearGradient>
+    <radialGradient id="orbA" cx="0.88" cy="0.16" r="0.65">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbB" cx="0.15" cy="0.92" r="0.6">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="580" y2="244" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.52"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.46"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C7D2FE" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect x="0.5" y="0.5" width="579" height="243" rx="18"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="580" height="244" fill="url(#bg)"/>
+    <ellipse cx="500" cy="36" rx="220" ry="150" fill="url(#orbA)"/>
+    <ellipse cx="90" cy="220" rx="210" ry="130" fill="url(#orbB)"/>
+    <rect x="48" y="0.7" width="484" height="1.4" fill="url(#sheen)"/>
+
+    <!-- Icon Box (Guestbook / Clipboard) -->
+    <rect x="26" y="24" width="40" height="40" rx="12" fill="#818CF8" fill-opacity="0.14" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1"/>
+    <rect x="37" y="34" width="18" height="20" rx="3" stroke="#A5B4FC" stroke-width="1.8" fill="#818CF8" fill-opacity="0.16"/>
+    <line x1="41" y1="40" x2="51" y2="40" stroke="#E0E7FF" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="41" y1="44.5" x2="51" y2="44.5" stroke="#C7D2FE" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="41" y1="49" x2="47" y2="49" stroke="#A5B4FC" stroke-width="1.6" stroke-linecap="round"/>
+
+    <!-- Category Pill -->
+    <rect x="78" y="31" width="218" height="26" rx="13" fill="#0F172A" fill-opacity="0.72" stroke="#818CF8" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="92" y="48" class="mono" font-size="10.5" font-weight="600" fill="#A5B4FC" letter-spacing="0.6">FULL-STACK MANAGEMENT</text>
+
+    <!-- Architecture Tag -->
+    <rect x="458" y="31" width="96" height="26" rx="13" fill="#818CF8" fill-opacity="0.15" stroke="#818CF8" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="506" y="48" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#C7D2FE">REST + UI</text>
+
+    <!-- Title & Description -->
+    <text x="26" y="99" class="sans" font-size="22" font-weight="700" fill="#F8FAFC" letter-spacing="-0.3">Sistem Buku Tamu Digital</text>
+    <text x="26" y="125" class="sans" font-size="13.5" fill="#CBD5E1">End-to-end digital guestbook &amp; institutional visitor tracking system</text>
+    <text x="26" y="145" class="sans" font-size="13.5" fill="#94A3B8">combining a PHP backend API with a responsive Ionic Angular client.</text>
+
+    <!-- Tech Stack Pills -->
+    <g transform="translate(26, 164)">
+      <rect x="0" y="0" width="54" height="24" rx="7" fill="#1E293B" fill-opacity="0.75" stroke="#334155" stroke-width="1"/>
+      <text x="27" y="16" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">PHP</text>
+
+      <rect x="62" y="0" width="76" height="24" rx="7" fill="#1E293B" fill-opacity="0.75" stroke="#334155" stroke-width="1"/>
+      <text x="100" y="16" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">Ionic 9</text>
+
+      <rect x="146" y="0" width="76" height="24" rx="7" fill="#1E293B" fill-opacity="0.75" stroke="#334155" stroke-width="1"/>
+      <text x="184" y="16" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">Angular</text>
+
+      <rect x="230" y="0" width="90" height="24" rx="7" fill="#1E293B" fill-opacity="0.75" stroke="#334155" stroke-width="1"/>
+      <text x="275" y="16" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">TypeScript</text>
+
+      <rect x="328" y="0" width="84" height="24" rx="7" fill="#1E293B" fill-opacity="0.75" stroke="#334155" stroke-width="1"/>
+      <text x="370" y="16" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">Capacitor</text>
+    </g>
+
+    <!-- Footer Divider & CTA -->
+    <line x1="26" y1="203" x2="554" y2="203" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+    <text x="26" y="226" class="mono" font-size="11.5" fill="#64748B">luthfialamsyah11 / sistem-buku-tamu</text>
+    <text x="554" y="226" text-anchor="end" class="sans" font-size="12.5" font-weight="600" fill="#A5B4FC">Explore Repository ↗</text>
+  </g>
+  <rect x="0.75" y="0.75" width="578.5" height="242.5" rx="18" stroke="url(#borderGrad)" stroke-width="1.3"/>
+</svg>

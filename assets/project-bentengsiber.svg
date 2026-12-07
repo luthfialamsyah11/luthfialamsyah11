@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="244" viewBox="0 0 580 244" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="580" y2="244" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080D1B"/>
+      <stop offset="60%" stop-color="#0E1629"/>
+      <stop offset="100%" stop-color="#13152E"/>
+    </linearGradient>
+    <radialGradient id="orbA" cx="0.88" cy="0.14" r="0.65">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbB" cx="0.15" cy="0.92" r="0.6">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="580" y2="244" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.52"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.48"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#BAE6FD" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect x="0.5" y="0.5" width="579" height="243" rx="18"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="580" height="244" fill="url(#bg)"/>
+    <ellipse cx="500" cy="36" rx="220" ry="150" fill="url(#orbA)"/>
+    <ellipse cx="90" cy="220" rx="210" ry="130" fill="url(#orbB)"/>
+    <rect x="48" y="0.7" width="484" height="1.4" fill="url(#sheen)"/>
+
+    <!-- Icon Box (Shield) -->
+    <rect x="26" y="24" width="40" height="40" rx="12" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1"/>
+    <path d="M46 33 L54 36.5 V43 C54 48.2 50.6 52.4 46 54 C41.4 52.4 38 48.2 38 43 V36.5 L46 33 Z" stroke="#7DD3FC" stroke-width="1.8" fill="#38BDF8" fill-opacity="0.18" stroke-linejoin="round"/>
+    <path d="M43 43.5 L45.2 45.7 L49.5 41" stroke="#E0F2FE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Category Pill -->
+    <rect x="78" y="31" width="234" height="26" rx="13" fill="#0F172A" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="92" y="48" class="mono" font-size="10.5" font-weight="600" fill="#7DD3FC" letter-spacing="0.6">CYBER-ENTERPRISE · FSM</text>
+
+    <!-- Featured Badge -->
+    <rect x="466" y="31" width="88" height="26" rx="13" fill="#A855F7" fill-opacity="0.16" stroke="#C084FC" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="510" y="48" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#E9D5FF">FLAGSHIP</text>
+
+    <!-- Title & Description -->
+    <text x="26" y="99" class="sans" font-size="22" font-weight="700" fill="#F8FAFC" letter-spacing="-0.3">BentengSiber &amp; FiberOps FSM</text>
+    <text x="26" y="125" class="sans" font-size="13.5" fill="#CBD5E1">Hybrid monorepo uniting a White-Label Security Posture Scanner</text>
+    <text x="26" y="145" class="sans" font-size="13.5" fill="#94A3B8">Micro-SaaS with an ISP Field Service Management PWA &amp; Laravel API.</text>
+
+    <!-- Tech Stack Pills -->
+    <g transform="translate(26, 164)">
+      <rect x="0" y="0" width="86" height="24" rx="7" fill="#1E293B" fill-opacity="0.75" stroke="#334155" stroke-width="1"/>
+      <text x="43" y="16" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">Next.js 14</text>
+
+      <rect x="94" y="0" width="88" height="24" rx="7" fill="#1E293B" fill-opacity="0.75" stroke="#334155" stroke-width="1"/>
+      <text x="138" y="16" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">Laravel 10</text>
+
+      <rect x="190" y="0" width="110" height="24" rx="7" fill="#1E293B" fill-opacity="0.75" stroke="#334155" stroke-width="1"/>
+      <text x="245" y="16" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">Ionic Angular</text>
+
+      <rect x="308" y="0" width="80" height="24" rx="7" fill="#1E293B" fill-opacity="0.75" stroke="#334155" stroke-width="1"/>
+      <text x="348" y="16" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">Supabase</text>
+
+      <rect x="396" y="0" width="60" height="24" rx="7" fill="#1E293B" fill-opacity="0.75" stroke="#334155" stroke-width="1"/>
+      <text x="426" y="16" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">MySQL</text>
+    </g>
+
+    <!-- Footer Divider & CTA -->
+    <line x1="26" y1="203" x2="554" y2="203" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+    <text x="26" y="226" class="mono" font-size="11.5" fill="#64748B">luthfialamsyah11 / fp-fiberapp</text>
+    <text x="554" y="226" text-anchor="end" class="sans" font-size="12.5" font-weight="600" fill="#7DD3FC">Explore Repository ↗</text>
+  </g>
+  <rect x="0.75" y="0.75" width="578.5" height="242.5" rx="18" stroke="url(#borderGrad)" stroke-width="1.3"/>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" fill="none">
+  <defs>
+    <linearGradient id="cBg1" x1="0" y1="0" x2="384" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080E1E"/>
+      <stop offset="100%" stop-color="#0F1830"/>
+    </linearGradient>
+    <linearGradient id="cBg2" x1="0" y1="0" x2="384" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0E20"/>
+      <stop offset="100%" stop-color="#151530"/>
+    </linearGradient>
+    <linearGradient id="cBg3" x1="0" y1="0" x2="384" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07121B"/>
+      <stop offset="100%" stop-color="#0D1E26"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="0.88" cy="0.16" r="0.7">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="0.88" cy="0.16" r="0.7">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g3" cx="0.88" cy="0.16" r="0.7">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="b1" x1="0" y1="0" x2="384" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="b2" x1="0" y1="0" x2="384" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="b3" x1="0" y1="0" x2="384" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+    </linearGradient>
+    <clipPath id="cardClip"><rect x="0.5" y="0.5" width="383" height="187" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <!-- CARD 1: FULL-STACK WEB -->
+  <g transform="translate(0, 1)">
+    <g clip-path="url(#cardClip)">
+      <rect width="384" height="188" fill="url(#cBg1)"/>
+      <ellipse cx="330" cy="30" rx="170" ry="120" fill="url(#g1)"/>
+      <rect x="24" y="22" width="38" height="38" rx="11" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1"/>
+      <path d="M38 36 L33 41 L38 46 M48 36 L53 41 L48 46 M44.5 34.5 L41.5 47.5" stroke="#7DD3FC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="74" y="38" class="mono" font-size="10.5" font-weight="600" fill="#7DD3FC" letter-spacing="0.8">01 · WEB SYSTEMS</text>
+      <text x="74" y="55" class="sans" font-size="17" font-weight="700" fill="#F8FAFC">Full-Stack Web Apps</text>
+      <text x="24" y="92" class="sans" font-size="13" fill="#CBD5E1">Architecting end-to-end SaaS platforms, admin</text>
+      <text x="24" y="111" class="sans" font-size="13" fill="#94A3B8">dashboards, and RESTful backends with clean UI.</text>
+      <rect x="24" y="138" width="336" height="28" rx="8" fill="#0F172A" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1"/>
+      <text x="38" y="156" class="mono" font-size="11" fill="#BAE6FD">React · Next.js · Laravel · TypeScript</text>
+    </g>
+    <rect x="0.75" y="0.75" width="382.5" height="186.5" rx="18" stroke="url(#b1)" stroke-width="1.3"/>
+  </g>
+
+  <!-- CARD 2: HYBRID MOBILE -->
+  <g transform="translate(408, 1)">
+    <g clip-path="url(#cardClip)">
+      <rect width="384" height="188" fill="url(#cBg2)"/>
+      <ellipse cx="330" cy="30" rx="170" ry="120" fill="url(#g2)"/>
+      <rect x="24" y="22" width="38" height="38" rx="11" fill="#A855F7" fill-opacity="0.14" stroke="#A855F7" stroke-opacity="0.4" stroke-width="1"/>
+      <rect x="37" y="31" width="12" height="20" rx="2.5" stroke="#D8B4FE" stroke-width="1.8"/>
+      <circle cx="43" cy="47.5" r="1" fill="#E9D5FF"/>
+      <text x="74" y="38" class="mono" font-size="10.5" font-weight="600" fill="#D8B4FE" letter-spacing="0.8">02 · MOBILE &amp; PWA</text>
+      <text x="74" y="55" class="sans" font-size="17" font-weight="700" fill="#F8FAFC">Hybrid Mobile Apps</text>
+      <text x="24" y="92" class="sans" font-size="13" fill="#CBD5E1">Building cross-platform Android &amp; PWA apps with</text>
+      <text x="24" y="111" class="sans" font-size="13" fill="#94A3B8">native GPS geolocation and field workflows.</text>
+      <rect x="24" y="138" width="336" height="28" rx="8" fill="#0F172A" fill-opacity="0.72" stroke="#A855F7" stroke-opacity="0.22" stroke-width="1"/>
+      <text x="38" y="156" class="mono" font-size="11" fill="#E9D5FF">Ionic · Angular · Capacitor · Android</text>
+    </g>
+    <rect x="0.75" y="0.75" width="382.5" height="186.5" rx="18" stroke="url(#b2)" stroke-width="1.3"/>
+  </g>
+
+  <!-- CARD 3: CLOUD & DATA -->
+  <g transform="translate(816, 1)">
+    <g clip-path="url(#cardClip)">
+      <rect width="384" height="188" fill="url(#cBg3)"/>
+      <ellipse cx="330" cy="30" rx="170" ry="120" fill="url(#g3)"/>
+      <rect x="24" y="22" width="38" height="38" rx="11" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.4" stroke-width="1"/>
+      <path d="M36.5 46.5 H49.8 C52 46.5 53.6 44.9 53.6 42.8 C53.6 40.9 52.1 39.3 50.1 39.2 C49.4 36.7 47.1 35 44.5 35 C41.4 35 38.9 37.3 38.6 40.2 C36.5 40.4 34.8 41.9 34.8 43.8 C34.8 45.3 35.5 46.5 36.5 46.5 Z" stroke="#6EE7B7" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="74" y="38" class="mono" font-size="10.5" font-weight="600" fill="#6EE7B7" letter-spacing="0.8">03 · CLOUD &amp; SECURITY</text>
+      <text x="74" y="55" class="sans" font-size="17" font-weight="700" fill="#F8FAFC">Cloud &amp; Modern APIs</text>
+      <text x="24" y="92" class="sans" font-size="13" fill="#CBD5E1">Deploying serverless web apps, auth pipelines,</text>
+      <text x="24" y="111" class="sans" font-size="13" fill="#94A3B8">real-time databases, and security audit tools.</text>
+      <rect x="24" y="138" width="336" height="28" rx="8" fill="#0F172A" fill-opacity="0.72" stroke="#34D399" stroke-opacity="0.22" stroke-width="1"/>
+      <text x="38" y="156" class="mono" font-size="11" fill="#A7F3D0">Firebase · Supabase · MySQL · Vercel</text>
+    </g>
+    <rect x="0.75" y="0.75" width="382.5" height="186.5" rx="18" stroke="url(#b3)" stroke-width="1.3"/>
+  </g>
+</svg>

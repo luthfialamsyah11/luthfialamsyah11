@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" fill="none">
+  <defs>
+    <!-- Deep obsidian canvas gradient -->
+    <linearGradient id="bgCanvas" x1="0" y1="0" x2="1200" y2="350" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060A14"/>
+      <stop offset="50%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+
+    <!-- Ambient aurora glows -->
+    <radialGradient id="glowCyan" cx="0.2" cy="0.2" r="0.65">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.26"/>
+      <stop offset="60%" stop-color="#0EA5E9" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0.82" cy="0.25" r="0.65">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="0.52" cy="0.95" r="0.55">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Frosted glass card fill & border -->
+    <linearGradient id="glassCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.075"/>
+      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="glassBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.48"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.42"/>
+    </linearGradient>
+    <linearGradient id="outerBorder" x1="0" y1="0" x2="1200" y2="350" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <!-- Name display gradient -->
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="topSheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Subtle architectural dot matrix -->
+    <pattern id="dotGrid" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#94A3B8" opacity="0.16"/>
+    </pattern>
+
+    <clipPath id="canvasClip">
+      <rect x="0.5" y="0.5" width="1199" height="349" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+    @keyframes pulseOrb {
+      0%, 100% { opacity: 0.78; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.06); }
+    }
+    @keyframes floatCard {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes statusPing {
+      0% { opacity: 0.9; r: 4; }
+      70% { opacity: 0; r: 10; }
+      100% { opacity: 0; r: 10; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    .orb-1 { transform-origin: 220px 80px; animation: pulseOrb 7s ease-in-out infinite; }
+    .orb-2 { transform-origin: 960px 100px; animation: pulseOrb 9s ease-in-out infinite 1.5s; }
+    .code-card { animation: floatCard 6.5s ease-in-out infinite; }
+    .ping-ring { animation: statusPing 2.4s cubic-bezier(0, 0, 0.2, 1) infinite; }
+    .cursor { animation: blink 1.1s step-end infinite; }
+  </style>
+
+  <!-- Base Canvas -->
+  <g clip-path="url(#canvasClip)">
+    <rect width="1200" height="350" fill="url(#bgCanvas)"/>
+    <rect width="1200" height="350" fill="url(#dotGrid)"/>
+
+    <!-- Ambient Aurora Orbs -->
+    <ellipse class="orb-1" cx="220" cy="80" rx="380" ry="240" fill="url(#glowCyan)"/>
+    <ellipse class="orb-2" cx="960" cy="100" rx="390" ry="260" fill="url(#glowViolet)"/>
+    <ellipse cx="620" cy="340" rx="360" ry="150" fill="url(#glowEmerald)"/>
+
+    <!-- Subtle Decorative Geometric Orbit Lines -->
+    <path d="M-40 290 Q 320 210 640 285 T 1240 230" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1.2" fill="none"/>
+    <path d="M-40 315 Q 350 245 680 310 T 1240 265" stroke="#818CF8" stroke-opacity="0.08" stroke-width="1" fill="none"/>
+
+    <!-- LEFT HERO CONTENT -->
+    <g transform="translate(52, 46)">
+      <!-- Availability Glass Pill -->
+      <rect x="0" y="0" width="332" height="32" rx="16" fill="#0F172A" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1"/>
+      <circle class="ping-ring" cx="19" cy="16" r="4" fill="#34D399"/>
+      <circle cx="19" cy="16" r="4" fill="#34D399"/>
+      <text x="34" y="20.5" class="mono" font-size="11.5" font-weight="600" fill="#CBD5E1" letter-spacing="0.8">AVAILABLE FOR COLLABORATION</text>
+
+      <!-- Display Name -->
+      <text x="0" y="102" class="sans" font-size="54" font-weight="800" fill="url(#nameGrad)" letter-spacing="-1.2">Luthfi Alamsyah</text>
+
+      <!-- Gradient Accent Rule -->
+      <rect x="0" y="118" width="220" height="3" rx="1.5" fill="url(#accentLine)"/>
+
+      <!-- Role & Bio -->
+      <text x="0" y="152" class="sans" font-size="20" font-weight="600" fill="#E2E8F0">Full-Stack Web &amp; Hybrid Mobile Developer</text>
+      <text x="0" y="182" class="sans" font-size="14.5" fill="#94A3B8">Building scalable SaaS platforms, Field Service apps, and modern web ecosystems</text>
+      <text x="0" y="203" class="sans" font-size="14.5" fill="#94A3B8">with React, Next.js, Angular/Ionic, Laravel, and cloud-native backends.</text>
+
+      <!-- Glass Metric Chips -->
+      <g transform="translate(0, 228)">
+        <rect x="0" y="0" width="168" height="34" rx="10" fill="#1E293B" fill-opacity="0.55" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1"/>
+        <text x="84" y="21.5" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#7DD3FC">@luthfialamsyah11</text>
+
+        <rect x="180" y="0" width="174" height="34" rx="10" fill="#1E293B" fill-opacity="0.55" stroke="#818CF8" stroke-opacity="0.28" stroke-width="1"/>
+        <text x="267" y="21.5" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#C7D2FE">Karawang, Indonesia</text>
+
+        <rect x="366" y="0" width="162" height="34" rx="10" fill="#1E293B" fill-opacity="0.55" stroke="#34D399" stroke-opacity="0.28" stroke-width="1"/>
+        <text x="447" y="21.5" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#A7F3D0">UBP Karawang · IT</text>
+      </g>
+    </g>
+
+    <!-- RIGHT FLOATING GLASS CODE CARD -->
+    <g transform="translate(706, 44)">
+      <g class="code-card">
+      <!-- Soft Backdrop Glow Behind Card -->
+      <rect x="8" y="10" width="444" height="260" rx="18" fill="#020617" fill-opacity="0.55"/>
+      <!-- Frosted Glass Panel -->
+      <rect x="0" y="0" width="444" height="262" rx="18" fill="url(#glassCard)" stroke="url(#glassBorder)" stroke-width="1.2"/>
+      <!-- Top Specular Highlight -->
+      <rect x="44" y="0.6" width="356" height="1.2" fill="url(#topSheen)"/>
+
+      <!-- Window Header Bar -->
+      <line x1="0" y1="40" x2="444" y2="40" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+      <circle cx="22" cy="20" r="5.5" fill="#F87171" opacity="0.9"/>
+      <circle cx="40" cy="20" r="5.5" fill="#FBBF24" opacity="0.9"/>
+      <circle cx="58" cy="20" r="5.5" fill="#34D399" opacity="0.9"/>
+      <text x="82" y="24" class="mono" font-size="12" fill="#94A3B8">luthfi.profile.ts</text>
+      <rect x="364" y="10" width="64" height="20" rx="6" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="0.8"/>
+      <text x="377" y="23.5" class="mono" font-size="10.5" font-weight="600" fill="#7DD3FC">TSX</text>
+
+      <!-- Code Lines -->
+      <g class="mono" font-size="12.5" transform="translate(20, 68)">
+        <text x="0" y="0" fill="#475569">01</text>
+        <text x="28" y="0"><tspan fill="#C084FC">export const </tspan><tspan fill="#38BDF8">developer</tspan><tspan fill="#94A3B8"> = {</tspan></text>
+
+        <text x="0" y="24" fill="#475569">02</text>
+        <text x="42" y="24"><tspan fill="#7DD3FC">name</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#A7F3D0">"Luthfi Alamsyah"</tspan><tspan fill="#94A3B8">,</tspan></text>
+
+        <text x="0" y="48" fill="#475569">03</text>
+        <text x="42" y="48"><tspan fill="#7DD3FC">role</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#A7F3D0">"Full-Stack Developer"</tspan><tspan fill="#94A3B8">,</tspan></text>
+
+        <text x="0" y="72" fill="#475569">04</text>
+        <text x="42" y="72"><tspan fill="#7DD3FC">web</tspan><tspan fill="#94A3B8">: [</tspan><tspan fill="#FDE68A">"React"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#FDE68A">"Next.js"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#FDE68A">"Laravel"</tspan><tspan fill="#94A3B8">],</tspan></text>
+
+        <text x="0" y="96" fill="#475569">05</text>
+        <text x="42" y="96"><tspan fill="#7DD3FC">mobile</tspan><tspan fill="#94A3B8">: [</tspan><tspan fill="#FDE68A">"Ionic"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#FDE68A">"Angular"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#FDE68A">"Capacitor"</tspan><tspan fill="#94A3B8">],</tspan></text>
+
+        <text x="0" y="120" fill="#475569">06</text>
+        <text x="42" y="120"><tspan fill="#7DD3FC">cloud</tspan><tspan fill="#94A3B8">: [</tspan><tspan fill="#FDE68A">"Firebase"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#FDE68A">"Supabase"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#FDE68A">"Vercel"</tspan><tspan fill="#94A3B8">],</tspan></text>
+
+        <text x="0" y="144" fill="#475569">07</text>
+        <text x="42" y="144"><tspan fill="#7DD3FC">mission</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#A7F3D0">"Ship clean &amp; impactful apps"</tspan></text>
+
+        <text x="0" y="168" fill="#475569">08</text>
+        <text x="28" y="168" fill="#94A3B8">};</text>
+        <rect class="cursor" x="48" y="156" width="8" height="15" rx="1.5" fill="#38BDF8"/>
+      </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="348.5" rx="22" stroke="url(#outerBorder)" stroke-width="1.5"/>
+</svg>

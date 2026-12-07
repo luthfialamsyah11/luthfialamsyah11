@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" fill="none">
+  <defs>
+    <linearGradient id="lineGrad" x1="0" y1="12" x2="1200" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#A855F7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="centerGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    @keyframes glowPulse {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+    .jewel { animation: glowPulse 3.5s ease-in-out infinite; }
+  </style>
+  <rect x="0" y="11.25" width="1200" height="1.5" fill="url(#lineGrad)"/>
+  <ellipse class="jewel" cx="600" cy="12" rx="34" ry="8" fill="url(#centerGlow)"/>
+  <path class="jewel" d="M600 6 L606 12 L600 18 L594 12 Z" fill="#0B1120" stroke="#7DD3FC" stroke-width="1.4"/>
+  <circle cx="600" cy="12" r="2" fill="#E0F2FE"/>
+</svg>
