@@ -73,7 +73,7 @@
       <g transform="translate(262, 72)">
         <rect x="0" y="0" width="224" height="74" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#A78BFA" stroke-opacity="0.26" stroke-width="1"/>
         <text x="16" y="24" class="mono" font-size="10.5" fill="#94A3B8">CODEBASE VOLUME</text>
-        <text x="16" y="54" class="sans" font-size="26" font-weight="800" fill="#C4B5FD">3.55 MB</text>
+        <text x="16" y="54" class="sans" font-size="26" font-weight="800" fill="#C4B5FD">3.58 MB</text>
         <text x="208" y="54" text-anchor="end" class="sans" font-size="11.5" fill="#64748B">Public repos</text>
       </g>
 
@@ -105,12 +105,12 @@
       <g transform="translate(24, 78)" class="bar-glow">
         <rect x="0" y="0" width="568" height="12" rx="6" fill="#1E293B"/>
         <g clip-path="url(#barClip)">
-      <rect x="0.00" y="0" width="153.85" height="12" fill="#A78BFA"/>
-      <rect x="153.85" y="0" width="144.25" height="12" fill="#FB7185"/>
-      <rect x="298.10" y="0" width="124.98" height="12" fill="#38BDF8"/>
-      <rect x="423.08" y="0" width="74.17" height="12" fill="#F97316"/>
-      <rect x="497.25" y="0" width="39.55" height="12" fill="#F472B6"/>
-      <rect x="536.80" y="0" width="31.20" height="12" fill="#94A3B8"/>
+      <rect x="0.00" y="0" width="153.81" height="12" fill="#A78BFA"/>
+      <rect x="153.81" y="0" width="143.38" height="12" fill="#FB7185"/>
+      <rect x="297.19" y="0" width="124.18" height="12" fill="#38BDF8"/>
+      <rect x="421.37" y="0" width="74.84" height="12" fill="#F97316"/>
+      <rect x="496.21" y="0" width="39.30" height="12" fill="#F472B6"/>
+      <rect x="535.51" y="0" width="32.49" height="12" fill="#94A3B8"/>
         </g>
       </g>
 
@@ -120,42 +120,42 @@
         <circle cx="14" cy="13" r="4.5" fill="#A78BFA"/>
         <text x="27" y="17" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">PHP</text>
         <text x="196" y="17" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#A78BFA">27.1%</text>
-        <text x="264" y="17" text-anchor="end" class="mono" font-size="11" fill="#64748B">962 KB</text>
+        <text x="264" y="17" text-anchor="end" class="mono" font-size="11" fill="#64748B">968 KB</text>
       </g>
       <g transform="translate(316, 116)">
         <rect x="0" y="0" width="276" height="26" rx="8" fill="#0F172A" fill-opacity="0.58" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
         <circle cx="14" cy="13" r="4.5" fill="#FB7185"/>
         <text x="27" y="17" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Blade</text>
-        <text x="196" y="17" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#FB7185">25.4%</text>
-        <text x="264" y="17" text-anchor="end" class="mono" font-size="11" fill="#64748B">902 KB</text>
+        <text x="196" y="17" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#FB7185">25.2%</text>
+        <text x="264" y="17" text-anchor="end" class="mono" font-size="11" fill="#64748B">903 KB</text>
       </g>
       <g transform="translate(24, 150)">
         <rect x="0" y="0" width="276" height="26" rx="8" fill="#0F172A" fill-opacity="0.58" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
         <circle cx="14" cy="13" r="4.5" fill="#38BDF8"/>
         <text x="27" y="17" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">TypeScript</text>
-        <text x="196" y="17" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#38BDF8">22.0%</text>
+        <text x="196" y="17" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#38BDF8">21.9%</text>
         <text x="264" y="17" text-anchor="end" class="mono" font-size="11" fill="#64748B">782 KB</text>
       </g>
       <g transform="translate(316, 150)">
         <rect x="0" y="0" width="276" height="26" rx="8" fill="#0F172A" fill-opacity="0.58" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
         <circle cx="14" cy="13" r="4.5" fill="#F97316"/>
         <text x="27" y="17" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">HTML</text>
-        <text x="196" y="17" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#F97316">13.1%</text>
-        <text x="264" y="17" text-anchor="end" class="mono" font-size="11" fill="#64748B">464 KB</text>
+        <text x="196" y="17" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#F97316">13.2%</text>
+        <text x="264" y="17" text-anchor="end" class="mono" font-size="11" fill="#64748B">471 KB</text>
       </g>
       <g transform="translate(24, 184)">
         <rect x="0" y="0" width="276" height="26" rx="8" fill="#0F172A" fill-opacity="0.58" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
         <circle cx="14" cy="13" r="4.5" fill="#F472B6"/>
         <text x="27" y="17" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">SCSS</text>
-        <text x="196" y="17" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#F472B6">7.0%</text>
+        <text x="196" y="17" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#F472B6">6.9%</text>
         <text x="264" y="17" text-anchor="end" class="mono" font-size="11" fill="#64748B">247 KB</text>
       </g>
       <g transform="translate(316, 184)">
         <rect x="0" y="0" width="276" height="26" rx="8" fill="#0F172A" fill-opacity="0.58" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
         <circle cx="14" cy="13" r="4.5" fill="#94A3B8"/>
         <text x="27" y="17" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Other</text>
-        <text x="196" y="17" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#94A3B8">5.5%</text>
-        <text x="264" y="17" text-anchor="end" class="mono" font-size="11" fill="#64748B">195 KB</text>
+        <text x="196" y="17" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#94A3B8">5.7%</text>
+        <text x="264" y="17" text-anchor="end" class="mono" font-size="11" fill="#64748B">205 KB</text>
       </g>
 
       <!-- Subtle Footer -->
